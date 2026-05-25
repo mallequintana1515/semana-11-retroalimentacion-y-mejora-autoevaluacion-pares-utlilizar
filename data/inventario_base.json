@@ -1,0 +1,30 @@
+[
+  {
+    "id": "I001",
+    "producto": "Cafe molido",
+    "categoria": "Bebidas",
+    "stock": 80,
+    "ubicacion": "Bodega A"
+  },
+  {
+    "id": "I002",
+    "producto": "Pan integral",
+    "categoria": "Panaderia",
+    "stock": 55,
+    "ubicacion": "Estante 2"
+  },
+  {
+    "id": "I003",
+    "producto": "Jugo natural",
+    "categoria": "Bebidas",
+    "stock": 34,
+    "ubicacion": "Refrigerador 1"
+  },
+  {
+    "id": "I004",
+    "producto": "Galletas de avena",
+    "categoria": "Snacks",
+    "stock": 60,
+    "ubicacion": "Estante 4"
+  }
+]
